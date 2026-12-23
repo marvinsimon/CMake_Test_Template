@@ -1,6 +1,3 @@
-cmake_minimum_required(VERSION 3.25)
-project(UnitTests)
-
 # Fetch the GTest Suit from Github
 include(FetchContent)
 FetchContent_Declare(
